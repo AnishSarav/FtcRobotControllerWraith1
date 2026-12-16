@@ -1,3 +1,4 @@
+/*
 package org.firstinspires.ftc.teamcode;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
@@ -117,3 +118,4 @@ public class BasicAuto extends LinearOpMode {
         backRight.setPower(0);
     }
 }
+*/
