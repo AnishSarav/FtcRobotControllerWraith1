@@ -127,14 +127,13 @@ public class Teleop extends LinearOpMode {
             else if(gamepad1.dpad_right)
             {
                 //shooter aims to the right
-                shooterdirection2.setPosition(0.65);
+
                 shooterdirection1.setPosition(0.65);
             }
             else if(gamepad1.dpad_left)
             {
                 //shooter aims to the left
                 shooterdirection2.setPosition(0.35);
-                shooterdirection1.setPosition(0.35);
             }
 
             if(gamepad1.dpad_down)
