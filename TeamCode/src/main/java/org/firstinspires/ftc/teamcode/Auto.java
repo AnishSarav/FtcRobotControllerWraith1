@@ -70,10 +70,13 @@ public class Auto extends LinearOpMode {
 
         if (opModeIsActive()) {
             // 1. Shoot for 1 second
+
+            flywheel1.setPower(0.5);
+            flywheel2.setPower(0.5);
+            intake.setPower(0.5);
+            sleep(100);
             flywheel1.setPower(1.0);
             flywheel2.setPower(1.0);
-            intake.setPower(0.3);
-            sleep(1000);
 
             // 2. Stop feeding and return flywheels to idle
             intake.setPower(0.0);
