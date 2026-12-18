@@ -136,12 +136,12 @@ public class Teleop extends LinearOpMode {
                 //shooterdirection2.setPosition(0.35);
             }
 
-            if(gamepad1.dpad_down)
+            //if(gamepad1.dpad_down)
             {
                 //flower down
                 //flower.setPosition(0.5);
             }
-            else
+            //else
             {
                 //flower up
                 //flower.setPosition(0.0);
