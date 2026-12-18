@@ -17,14 +17,14 @@ public class Teleop extends LinearOpMode {
     public DcMotorEx backRight;
 
     // Mechanism Motors
-    public DcMotorEx intake;
-    public DcMotorEx flywheel1;
-    public DcMotorEx flywheel2;
+    //public DcMotorEx intake;
+    //public DcMotorEx flywheel1;
+    //public DcMotorEx flywheel2;
 
     //Servo
-    public Servo shooterdirection1;
-    public Servo shooterdirection2;
-    public Servo flower;
+    //public Servo shooterdirection1;
+    //public Servo shooterdirection2;
+    //public Servo flower;
 
 
     @Override
@@ -36,14 +36,14 @@ public class Teleop extends LinearOpMode {
         backRight  = hardwareMap.get(DcMotorEx.class, "backRight");
 
         // Initialize Mechanism Motors
-        intake    = hardwareMap.get(DcMotorEx.class, "intake");
-        flywheel1 = hardwareMap.get(DcMotorEx.class, "flywheel1");
-        flywheel2 = hardwareMap.get(DcMotorEx.class, "flywheel2");
+        //intake    = hardwareMap.get(DcMotorEx.class, "intake");
+        //flywheel1 = hardwareMap.get(DcMotorEx.class, "flywheel1");
+        //flywheel2 = hardwareMap.get(DcMotorEx.class, "flywheel2");
 
         // Initialize Servos
-        shooterdirection1 = hardwareMap.get(Servo.class, "shooterdirection1");
-        shooterdirection2 = hardwareMap.get(Servo.class, "shooterdirection2");
-        flower            = hardwareMap.get(Servo.class, "flower");
+        //shooterdirection1 = hardwareMap.get(Servo.class, "shooterdirection1");
+        //shooterdirection2 = hardwareMap.get(Servo.class, "shooterdirection2");
+        //flower            = hardwareMap.get(Servo.class, "flower");
 
         // Left-side drive motors are mirrored
         frontLeft.setDirection(DcMotor.Direction.REVERSE);
@@ -89,9 +89,9 @@ public class Teleop extends LinearOpMode {
             // --- 2. INTAKE & FLYWHEEL LOGIC ---
 
             // Always have flywheels on
-            flywheel1.setPower(0.3);
-            flywheel2.setPower(0.3);
-            intake.setPower(0.0);
+            //flywheel1.setPower(0.3);
+            //flywheel2.setPower(0.3);
+            //intake.setPower(0.0);
 
 
 
@@ -100,20 +100,20 @@ public class Teleop extends LinearOpMode {
             if (gamepad1.x)
             {
                 //shoot
-                flywheel1.setPower(1.0);
-                flywheel2.setPower(1.0);
-                intake.setPower(0.3);
+                //flywheel1.setPower(1.0);
+                //flywheel2.setPower(1.0);
+                //intake.setPower(0.3);
             }
             else if (gamepad1.a)
             {
                 //intake
-                intake.setPower(1.0);
-                flywheel1.setPower(0.3);
-                flywheel2.setPower(0.3);
+                //intake.setPower(1.0);
+                //flywheel1.setPower(0.3);
+                //flywheel2.setPower(0.3);
             }
             else if(gamepad1.b)
             {
-                intake.setPower(-0.5);
+                //intake.setPower(-0.5);
             }
 
 
@@ -121,30 +121,30 @@ public class Teleop extends LinearOpMode {
 
             if(gamepad1.dpad_up)
             {
-                shooterdirection2.setPosition(0.5);
-                shooterdirection1.setPosition(0.5);
+                //shooterdirection2.setPosition(0.5);
+                //shooterdirection1.setPosition(0.5);
             }
             else if(gamepad1.dpad_right)
             {
                 //shooter aims to the right
 
-                shooterdirection1.setPosition(0.65);
+                //shooterdirection1.setPosition(0.65);
             }
             else if(gamepad1.dpad_left)
             {
                 //shooter aims to the left
-                shooterdirection2.setPosition(0.35);
+                //shooterdirection2.setPosition(0.35);
             }
 
             if(gamepad1.dpad_down)
             {
                 //flower down
-                flower.setPosition(0.5);
+                //flower.setPosition(0.5);
             }
             else
             {
                 //flower up
-                flower.setPosition(0.0);
+                //flower.setPosition(0.0);
             }
 
 
@@ -164,9 +164,9 @@ public class Teleop extends LinearOpMode {
             // --- 3. TELEMETRY ---
             telemetry.addData("Drive Power", "fl: %.2f, fr: %.2f, bl: %.2f, br: %.2f",
                     frontLeft.getPower(), frontRight.getPower(), backLeft.getPower(), backRight.getPower());
-            telemetry.addData("Intake Power", "%.2f", intake.getPower());
-            telemetry.addData("Shooter Power", "f1: %.2f, f2: %.2f",
-                    flywheel1.getPower(), flywheel2.getPower());
+            //telemetry.addData("Intake Power", "%.2f", intake.getPower());
+            //telemetry.addData("Shooter Power", "f1: %.2f, f2: %.2f",
+            //flywheel1.getPower(), flywheel2.getPower());
             telemetry.update();
         }
     }
